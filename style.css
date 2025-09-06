@@ -1,0 +1,20 @@
+.mymain{
+    background-color: #3b5d50 !important;
+}
+.othermain{
+    color: #ffae21 !important;
+    text-decoration: none !important;
+}
+.coloryellow{
+    background-color: #ffae21 !important;
+}
+.coloryellow:hover{
+    background-color: #e5941c !important;
+}
+.btncolorhover:hover{
+    background-color: #ffae21 !important;
+color: white !important;
+}
+.bordercoloryellow{
+    border-color: #ffae21 !important;
+}

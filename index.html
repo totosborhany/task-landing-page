@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>  
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- navbar -->
+<nav class="navbar navbar-expand-xxl navbar-dark bg-dark mymain sticky-top" aria-label="Seventh navbar example">
+    <div class="container-fluid">
+        <!-- Brand -->
+        <a class="navbar-brand othermain" href="#">Learnify</a>
+
+        <!-- Toggle button for mobile -->
+        <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarsExampleXxl" aria-controls="navbarsExampleXxl" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar items -->
+        <div class="collapse navbar-collapse" id="navbarsExampleXxl">
+            <ul class="navbar-nav me-auto mb-2 mb-xl-0">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#hero">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#courses">Courses</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#features">Features</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#pricing">Pricing</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <div class="dropdown" id="dark-mode-toggle">
+                    <button id="dark-mode-btn"  class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-brightness-high-fill"
+                viewBox="0 0 16 16">
+                <path
+                    d="M12 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708" />
+            </svg>
+                         Light
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#" id="light-mode"><i class="bi bi-brightness-high"></i>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-brightness-high-fill"
+                        viewBox="0 0 16 16">
+                        <path
+                            d="M12 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708" />
+                    </svg>
+                            Light</a></li>
+                        <li><a class="dropdown-item" href="#" id="dark-mode">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-moon-stars-fill"
+                                viewBox="0 0 16 16">
+                                <path
+                                    d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278" />
+                                <path
+                                    d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.73 1.73 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.73 1.73 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.73 1.73 0 0 0 1.097-1.097zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z" />
+                            </svg>
+                        Dark</a></li>
+                    </ul>
+                </div>
+
+
+            <li class="nav-item dropdown" id="language-dropdown">
+                <a class="nav-link dropdown-toggle"  id="language-dropdown-toggle-show" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    English
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item"  id="En" href="./index.html">English</a></li>
+                    <li><a class="dropdown-item" id="Ar" href="./index arabic.html">Arabic</a></li>
+
+                </ul>
+            </li>
+
+            </ul>
+
+            <!-- Search + Auth buttons -->
+            <form class="d-flex me-3" role="search">
+                <input class="form-control" type="search" placeholder="Search" aria-label="Search">
+            </form>
+            <div class="d-flex">
+                <button type="button" class="btn btn-outline-light me-2">Login</button>
+                <button type="button" class="btn btn-warning">Sign Up Free</button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+ <section class="mymain othermain" id="hero">
+<div class="container col-12 px-4 py-5 mymain othermain mb-5"   >
+    <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6"> <img src="./assets/courses.png" class="d-block mx-lg-auto img-fluid"
+                alt="Bootstrap Themes" width="700" height="500" loading="lazy"> </div>
+        <div class="col-lg-6">
+            <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3 othermain">📚 Quickly learn new skills with Learnify</h1>
+            <p class="lead ">Design your future with Learnify, the modern online learning platform. Explore expert-led courses, interactive lessons,
+            and flexible learning paths — all designed to help you grow, anytime and anywhere.</p>
+            
+        </div>
+    </div>
+</div>
+</section>
+<!-- courses -->
+
+
+<div class="container my-4 p-5" id="courses">
+    <header class="py-5">
+        <div class="pricing-header p-3 pb-md-4 mx-auto text-center">
+            <h1 class="display-4 fw-normal text-body-emphasis">Courses</h1>
+            <p class="fs-5 text-body-secondary">Choose the right course and start learning with Learnify. Whether you’re
+                just getting started, looking to grow your
+                skills, or need advanced features for teams — we’ve got a course that fits you..</p>
+        </div>
+    </header>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+
+        <div class="col py-3">
+            <div class="card h-100">
+                <img src="./assets/360_F_321243084_GstfWflk1eTLlzUdRZ5mjoP5IG1iCc8J.jpg" class="card-img-top"
+                    alt="Course 1">
+                <div class="card-body">
+                    <h5 class="card-title">Web Development Bootcamp</h5>
+                    <p class="card-text">Learn HTML, CSS, JavaScript, and more to build responsive websites.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col py-3">
+            <div class="card h-100">
+                <img src="./assets/what-is-bootstrap.webp" class="card-img-top" alt="Course 2">
+                <div class="card-body">
+                    <h5 class="card-title">Bootstrap 5 Essentials</h5>
+                    <p class="card-text">Master responsive web design with Bootstrap 5, the world's most popular
+                        front-end framework.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col p-3">
+            <div class="card h-100">
+                <img src="./assets/cb88-java-logo-001.jpg" class="card-img-top" alt="Course 3">
+                <div class="card-body">
+                    <h5 class="card-title">Java Essentials</h5>
+                    <p class="card-text">Learn the fundamentals of Java programming, including object-oriented concepts
+                        and core APIs.</p>
+                </div>
+            </div>
+        </div>
+
+    </div> <!-- Close row -->
+</div> <!-- Close container -->
+
+<!-- features -->
+<div id="features" class="container px-4 py-5" id="featured-3" data--h-bstatus="0OBSERVED">
+    <h2 class="pb-2 border-bottom" data--h-bstatus="0OBSERVED">Features</h2>
+    <div class="row g-4 py-5 row-cols-1 row-cols-lg-3" data--h-bstatus="0OBSERVED">
+        <div class="feature col" data--h-bstatus="0OBSERVED">
+            <div class="feature-icon d-inline-flex align-items-center justify-content-center mymain bg-gradient fs-2 mb-3"
+                data--h-bstatus="0OBSERVED"> 
+            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-award p-2"
+                viewBox="0 0 16 16">
+                <path
+                    d="M9.669.864 8 0 6.331.864l-1.858.282-.842 1.68-1.337 1.32L2.6 6l-.306 1.854 1.337 1.32.842 1.68 1.858.282L8 12l1.669-.864 1.858-.282.842-1.68 1.337-1.32L13.4 6l.306-1.854-1.337-1.32-.842-1.68zm1.196 1.193.684 1.365 1.086 1.072L12.387 6l.248 1.506-1.086 1.072-.684 1.365-1.51.229L8 10.874l-1.355-.702-1.51-.229-.684-1.365-1.086-1.072L3.614 6l-.25-1.506 1.087-1.072.684-1.365 1.51-.229L8 1.126l1.356.702z" />
+                <path d="M4 11.794V16l4-1 4 1v-4.206l-2.018.306L8 13.126 6.018 12.1z" />
+            </svg>
+            </div>
+            <h3 class="fs-2 text-body-emphasis" data--h-bstatus="0OBSERVED">Strong Certificates</h3>
+            <p data--h-bstatus="0OBSERVED">Earn certificates for completing courses and showcase your skills to
+                employers.</p> <a href="#"
+                class="icon-link" data--h-bstatus="0OBSERVED">
+                Features
+                <svg class="bi" aria-hidden="true" data--h-bstatus="0OBSERVED">
+                    <use xlink:href="#chevron-right" data--h-bstatus="0OBSERVED"></use>
+                </svg> </a>
+        </div>
+        <div class="feature col" data--h-bstatus="0OBSERVED">
+            <div class="feature-icon d-inline-flex align-items-center justify-content-center mymain bg-gradient fs-2 mb-3 "
+                data--h-bstatus="0OBSERVED"> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-headset p-2"
+                    viewBox="0 0 16 16">
+                    <path
+                        d="M8 1a5 5 0 0 0-5 5v1h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a6 6 0 1 1 12 0v6a2.5 2.5 0 0 1-2.5 2.5H9.366a1 1 0 0 1-.866.5h-1a1 1 0 1 1 0-2h1a1 1 0 0 1 .866.5H11.5A1.5 1.5 0 0 0 13 12h-1a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h1V6a5 5 0 0 0-5-5" />
+                </svg> </div>
+            <h3 class="fs-2 text-body-emphasis" data--h-bstatus="0OBSERVED">24/7 technical support</h3>
+            <p data--h-bstatus="0OBSERVED">technical support available around the clock to assist you with any issues.</p> <a href="#"
+                class="icon-link" data--h-bstatus="0OBSERVED">
+                Call to action
+                <svg class="bi" aria-hidden="true" data--h-bstatus="0OBSERVED">
+                    <use xlink:href="#chevron-right" data--h-bstatus="0OBSERVED"></use>
+                </svg> 
+            </a>
+        </div>
+        <div class="feature col" data--h-bstatus="0OBSERVED">
+            <div class="feature-icon d-inline-flex align-items-center justify-content-center mymain bg-gradient fs-2 mb-3"
+                data--h-bstatus="0OBSERVED"> <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-person-check-fill p-2"
+                    viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M15.854 5.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L12.5 7.793l2.646-2.647a.5.5 0 0 1 .708 0" />
+                    <path d="M1 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                </svg> </div>
+            <h3 class="fs-2 text-body-emphasis" data--h-bstatus="0OBSERVED">instructors</h3>
+            <p data--h-bstatus="0OBSERVED">Best instructors available to help you learn.</p> <a href="#"
+                class="icon-link" data--h-bstatus="0OBSERVED">
+                Call to action
+                <svg class="bi" aria-hidden="true" data--h-bstatus="0OBSERVED">
+                    <use xlink:href="#chevron-right" data--h-bstatus="0OBSERVED"></use>
+                </svg> </a>
+        </div>
+    </div>
+</div>
+
+<!-- pricing -->
+<section id="pricing">
+
+    <div class="container py-3">
+        <header>
+      
+            <div class="pricing-header p-3 pb-md-4 mx-auto text-center">
+                <h1 class="display-4 fw-normal text-body-emphasis">Pricing</h1>
+                <p class="fs-5 text-body-secondary">Choose the plan that fits your learning journey</p>
+            </div>
+        </header>
+            <div class="row row-cols-1 row-cols-lg-3 mb-3 text-center">
+                <div class="col">
+                    <div class="card mb-4 rounded-3 shadow-sm">
+                        <div class="card-header py-3">
+                            <h4 class="my-0 fw-normal">Free</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title ">$0<small
+                                    class="text-body-secondary fw-light">/mo</small></h1>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li>Access to 5 free courses</li>
+                                <li>Basic quizzes & assignments</li>
+                                <li>Community forum access</li>
+                                <li>Standard support</li>
+                            </ul> <button type="button" class="w-100 btn btn-lg bordercoloryellow othermain btncolorhover">Sign up for
+                                free</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card mb-4 rounded-3 shadow-sm">
+                        <div class="card-header py-3">
+                            <h4 class="my-0 fw-normal">Pro</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title">$15<small
+                                    class="text-body-secondary fw-light">/mo</small></h1>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li>Unlimited courses</li>
+                                <li>Downloadable resources</li>
+                                <li>Certificates of completion</li>
+                                <li>Priority email support</li>
+                            </ul> <button type="button" class="w-100 btn btn-lg coloryellow">Get started</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card mb-4 rounded-3 shadow-sm bordercoloryellow">
+                        <div class="card-header py-3 text-bg-primary coloryellow">
+                            <h4 class="my-0 fw-normal">Enterprise</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title">$29<small
+                                    class="text-body-secondary fw-light">/mo</small></h1>
+                            <ul class="list-unstyled mt-3 mb-4">
+                        <li>Team dashboard</li>
+                        <li>30 user accounts included</li>
+                        <li>Custom learning paths</li>
+                        <li>Dedicated instructor support</li>
+                            </ul> <button type="button" class="w-100 btn btn-lg coloryellow">Contact us</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+<!-- about -->
+<div class="container mt-5 mb-5 p-5" id="about">
+    <h2 class="text-center fw-bold mb-4">About Learnify</h2>
+    <div class="row text-center">
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Our Mission</h5>
+                    <p class="card-text">To make learning accessible, affordable, and engaging for everyone.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Our Vision</h5>
+                    <p class="card-text">Empower learners to unlock opportunities and achieve their goals worldwide.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Our Values</h5>
+                    <p class="card-text">Excellence, accessibility, and innovation in education.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- footer -->
+<div class="mymain othermain container-fluid mt-5">
+    <div class="row justify-content-md-center p-5">
+        <div class="col-xl-4 text-center">
+            <p class="text-body-secondary othermain">© 2024 Learnify, Inc. All rights reserved.</p>
+            <p class="text-body-secondary othermain">Privacy Policy</p>
+            <p class="text-body-secondary othermain">Terms of Service</p>
+        </div> 
+<div class="col-xl-2 text-center py-5 mx-auto">
+<a href="#" class="othermain">Learnify</a></div>
+
+<div class="col-xl-6 text-center py-5">
+            <a href="#hero" class="text-body-secondary me-3 othermain">Home</a>
+            <a href="#courses" class="text-body-secondary me-3 othermain">Courses</a>
+            <a href="#features" class="text-body-secondary me-3 othermain">Features</a>
+            <a href="#pricing" class="text-body-secondary me-3 othermain">Pricing</a>
+            <a href="#about" class="text-body-secondary othermain">About</a>
+
+        </div>
+    </div>
+ 
+
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+    crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعلم</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- شريط التنقل -->
+<nav class="navbar navbar-expand-xxl navbar-dark bg-dark mymain sticky-top">
+    <div class="container-fluid">
+        <!-- الشعار -->
+        <a class="navbar-brand othermain" href="#">ليرنـفاي</a>
+
+        <!-- زر الموبايل -->
+        <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarsExampleXxl" aria-controls="navbarsExampleXxl" aria-expanded="false"
+            aria-label="تبديل القائمة">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- عناصر القائمة -->
+        <div class="collapse navbar-collapse ms-auto" id="navbarsExampleXxl">
+            <ul class="navbar-nav ms-auto mb-2 mb-xl-0">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#hero">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#courses">الدورات</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#features">المميزات</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#pricing">الأسعار</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">عنّا</a>
+                </li>
+
+                <!-- الوضع الليلي (ما اتغيّر) -->
+                <div class="dropdown" id="dark-mode-toggle">
+                    <button id="dark-mode-btn" class="btn btn-secondary dropdown-toggle" type="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        🌞 فاتح
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#" id="light-mode">فاتح</a></li>
+                        <li><a class="dropdown-item" href="#" id="dark-mode">داكن</a></li>
+                    </ul>
+                </div>
+
+                <!-- اللغة -->
+                <li class="nav-item dropdown" id="language-dropdown">
+                    <a class="nav-link dropdown-toggle" id="language-dropdown-toggle-show" href="#" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        العربية
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" id="En" href="./index.html">الإنجليزية</a></li>
+                        <li><a class="dropdown-item" id="Ar" href="./index arabic.html">العربية</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <!-- البحث + تسجيل الدخول -->
+            <form class="d-flex ms-3" role="search">
+                <input class="form-control" type="search" placeholder="بحث" aria-label="بحث">
+            </form>
+            <div class="d-flex">
+                <button type="button" class="btn btn-outline-light ms-2">تسجيل الدخول</button>
+                <button type="button" class="btn btn-warning">سجّل مجانًا</button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+    <!-- قسم البداية -->
+    <section class="mymain othermain" id="hero">
+        <div class="container col-12 px-4 py-5 mymain othermain mb-5">
+            <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+                <div class="col-10 col-sm-8 col-lg-6">
+                    <img src="./assets/courses.png" class="d-block mx-lg-auto img-fluid" alt="تعلم" width="700"
+                        height="500" loading="lazy">
+                </div>
+                <div class="col-lg-6">
+                    <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3 othermain">📚 تعلّم مهارات جديدة بسرعة مع
+                        ليرنـفاي</h1>
+                    <p class="lead">اصنع مستقبلك مع ليرنـفاي، منصة التعليم الحديثة عبر الإنترنت. استكشف دورات يقودها
+                        خبراء، دروس تفاعلية، ومسارات تعلم مرنة — كلها مصممة لمساعدتك على التطور في أي وقت ومن أي مكان.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الدورات -->
+    <div class="container my-4 p-5" id="courses">
+        <header class="py-5">
+            <div class="pricing-header p-3 pb-md-4 mx-auto text-center">
+                <h1 class="display-4 fw-normal text-body-emphasis">الدورات</h1>
+                <p class="fs-5 text-body-secondary">اختر الدورة المناسبة وابدأ التعلم مع ليرنـفاي. سواء كنت مبتدئًا، أو
+                    تريد تطوير مهاراتك، أو تحتاج لمستويات متقدمة للفرق — لدينا الدورة التي تناسبك.</p>
+            </div>
+        </header>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+            <div class="col py-3">
+                <div class="card h-100">
+                    <img src="./assets/360_F_321243084_GstfWflk1eTLlzUdRZ5mjoP5IG1iCc8J.jpg" class="card-img-top"
+                        alt="دورة 1">
+                    <div class="card-body">
+                        <h5 class="card-title">معسكر تطوير الويب</h5>
+                        <p class="card-text">تعلّم HTML, CSS, JavaScript والمزيد لبناء مواقع متجاوبة.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col py-3">
+                <div class="card h-100">
+                    <img src="./assets/what-is-bootstrap.webp" class="card-img-top" alt="دورة 2">
+                    <div class="card-body">
+                        <h5 class="card-title">أساسيات Bootstrap 5</h5>
+                        <p class="card-text">أتقن تصميم الويب المتجاوب باستخدام Bootstrap 5، أشهر إطار عمل للواجهة
+                            الأمامية.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col p-3">
+                <div class="card h-100">
+                    <img src="./assets/cb88-java-logo-001.jpg" class="card-img-top" alt="دورة 3">
+                    <div class="card-body">
+                        <h5 class="card-title">أساسيات جافا</h5>
+                        <p class="card-text">تعلّم أساسيات برمجة Java بما في ذلك مفاهيم البرمجة الكائنية وواجهات برمجة
+                            التطبيقات الأساسية.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- المميزات -->
+    <div id="features" class="container px-4 py-5">
+        <h2 class="pb-2 border-bottom">المميزات</h2>
+        <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+            <div class="feature col">
+                <div
+                    class="feature-icon d-inline-flex align-items-center justify-content-center mymain bg-gradient fs-2 mb-3">
+                    🏅</div>
+                <h3 class="fs-2 text-body-emphasis">شهادات قوية</h3>
+                <p>احصل على شهادات عند إكمال الدورات واعرض مهاراتك لأصحاب العمل.</p>
+            </div>
+            <div class="feature col">
+                <div
+                    class="feature-icon d-inline-flex align-items-center justify-content-center mymain bg-gradient fs-2 mb-3">
+                    🎧</div>
+                <h3 class="fs-2 text-body-emphasis">دعم فني 24/7</h3>
+                <p>دعم فني متاح طوال الوقت لمساعدتك في أي مشكلة.</p>
+            </div>
+            <div class="feature col">
+                <div
+                    class="feature-icon d-inline-flex align-items-center justify-content-center mymain bg-gradient fs-2 mb-3">
+                    👨‍🏫</div>
+                <h3 class="fs-2 text-body-emphasis">أفضل المدرسين</h3>
+                <p>مدرسون خبراء لمساعدتك في التعلم.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- الأسعار -->
+    <section id="pricing">
+        <div class="container py-3">
+            <header>
+                <div class="pricing-header p-3 pb-md-4 mx-auto text-center">
+                    <h1 class="display-4 fw-normal text-body-emphasis">الأسعار</h1>
+                    <p class="fs-5 text-body-secondary">اختر الخطة التي تناسب رحلتك التعليمية</p>
+                </div>
+            </header>
+            <div class="row row-cols-1 row-cols-lg-3 mb-3 text-center">
+                <div class="col">
+                    <div class="card mb-4 rounded-3 shadow-sm">
+                        <div class="card-header py-3">
+                            <h4 class="my-0 fw-normal">مجاني</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title">0$<small
+                                    class="text-body-secondary fw-light">/شهريًا</small></h1>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li>الوصول إلى 5 دورات مجانية</li>
+                                <li>اختبارات وتمارين أساسية</li>
+                                <li>الوصول لمنتدى المجتمع</li>
+                                <li>دعم قياسي</li>
+                            </ul>
+                            <button type="button"
+                                class="w-100 btn btn-lg bordercoloryellow othermain btncolorhover">سجّل مجانًا</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card mb-4 rounded-3 shadow-sm">
+                        <div class="card-header py-3">
+                            <h4 class="my-0 fw-normal">احترافي</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title">15$<small
+                                    class="text-body-secondary fw-light">/شهريًا</small></h1>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li>دورات غير محدودة</li>
+                                <li>موارد قابلة للتحميل</li>
+                                <li>شهادات إتمام</li>
+                                <li>دعم بريد إلكتروني مميز</li>
+                            </ul>
+                            <button type="button" class="w-100 btn btn-lg coloryellow">ابدأ الآن</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card mb-4 rounded-3 shadow-sm bordercoloryellow">
+                        <div class="card-header py-3 text-bg-primary coloryellow">
+                            <h4 class="my-0 fw-normal">شركات</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title">29$<small
+                                    class="text-body-secondary fw-light">/شهريًا</small></h1>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li>لوحة تحكم للفرق</li>
+                                <li>30 حساب مستخدم</li>
+                                <li>مسارات تعلم مخصصة</li>
+                                <li>دعم من مدرب مخصص</li>
+                            </ul>
+                            <button type="button" class="w-100 btn btn-lg coloryellow">تواصل معنا</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- من نحن -->
+    <div class="container mt-5 mb-5 p-5" id="about">
+        <h2 class="text-center fw-bold mb-4">عن ليرنـفاي</h2>
+        <div class="row text-center">
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">مهمتنا</h5>
+                        <p class="card-text">جعل التعلم متاحًا، ميسور التكلفة، وجذابًا للجميع.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">رؤيتنا</h5>
+                        <p class="card-text">تمكين المتعلمين من اغتنام الفرص وتحقيق أهدافهم في جميع أنحاء العالم.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">قيمنا</h5>
+                        <p class="card-text">التميز، سهولة الوصول، والابتكار في التعليم.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- الفوتر -->
+    <div class="mymain othermain container-fluid mt-5">
+        <div class="row justify-content-md-center p-5">
+            <div class="col-xl-4 text-center">
+                <p class="text-body-secondary othermain">© 2024 ليرنـفاي. جميع الحقوق محفوظة.</p>
+                <p class="text-body-secondary othermain">سياسة الخصوصية</p>
+                <p class="text-body-secondary othermain">شروط الاستخدام</p>
+            </div>
+            <div class="col-xl-2 text-center py-5 mx-auto">
+                <a href="#" class="othermain">ليرنـفاي</a>
+            </div>
+            <div class="col-xl-6 text-center py-5">
+                <a href="#hero" class="text-body-secondary me-3 othermain">الرئيسية</a>
+                <a href="#courses" class="text-body-secondary me-3 othermain">الدورات</a>
+                <a href="#features" class="text-body-secondary me-3 othermain">المميزات</a>
+                <a href="#pricing" class="text-body-secondary me-3 othermain">الأسعار</a>
+                <a href="#about" class="text-body-secondary othermain">عنّا</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
